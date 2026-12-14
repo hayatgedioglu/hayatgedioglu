@@ -1,16 +1,17 @@
-## Hi there 👋
+# Merhaba, ben Uğur Hayat Gedioğlu 👋
 
-<!--
-**hayatgedioglu/hayatgedioglu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+İstanbul Üniversitesi , Yönetim Bilişim Sistemleri 4. sınıf öğrencisiyim. Veri analizi ve iş zekâsı
+alanlarında finans, sigorta ve otomotiv sektörlerine yönelik projeler geliştiriyorum.
 
-Here are some ideas to get you started:
+## 🛠️ Kullandığım araçlar
+SQL · Power BI · Python (pandas, scikit-learn) · Git · C#
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projelerim
+- 🏦 **Finans:** Banka müşteri kaybı (churn) analizi – SQL + Power BI paneli *(yakında)*
+- 🛡️ **Sigorta:** Sağlık sigortası prim tahmini – Python *(yakında)*
+- 🚗 **Otomotiv:** Makine arızası tahmini (kestirimci bakım) – Python *(yakında)*
+
+## 📫 İletişim
+hayatugur383@gmail.com
+
+
